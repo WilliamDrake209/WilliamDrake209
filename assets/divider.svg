@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="12" viewBox="0 0 1200 12">
+  <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#05d9e8"/><stop offset=".5" stop-color="#ff2a6d"/><stop offset="1" stop-color="#f9f002"/></linearGradient>
+  <filter id="f"><feGaussianBlur stdDeviation="2"/></filter></defs>
+  <rect x="0" y="4" width="1200" height="4" fill="url(#g)" filter="url(#f)"/>
+  <rect x="0" y="5" width="1200" height="2" fill="url(#g)"/>
+</svg>
