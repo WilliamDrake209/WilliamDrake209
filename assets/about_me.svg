@@ -25,12 +25,12 @@
   <circle cx="30" cy="24" r="6" fill="#ff2a6d"/>
   <circle cx="52" cy="24" r="6" fill="#f9f002"/>
   <circle cx="74" cy="24" r="6" fill="#05d9e8"/>
-  <text x="450" y="29" text-anchor="middle" class="d" style="font-size:14px">guillermo@modokernel:~$ cat about_me.yaml</text>
+  <text x="450" y="29" text-anchor="middle" class="d" style="font-size:14px">guillermo@williamdrake:~$ cat about_me.yaml</text>
 
   <g transform="translate(30,75)">
     <text y="0"><tspan class="k">name</tspan><tspan class="d">: </tspan><tspan class="s">Guillermo</tspan></text>
     <text y="24"><tspan class="k">role</tspan><tspan class="d">: </tspan><tspan class="v">Estudiante de FP Básica · Informática y Comunicaciones</tspan></text>
-    <text y="48"><tspan class="k">creator</tspan><tspan class="d">: </tspan><tspan class="v">ModoKernel</tspan><tspan class="c">  # YouTube · noticias de informática y videojuegos</tspan></text>
+    <text y="48"><tspan class="k">gaming</tspan><tspan class="d">: </tspan><tspan class="v">Steam</tspan><tspan class="c">  # 🎮 cuando no estoy entre cables</tspan></text>
 
     <text y="88"><tspan class="k">studying</tspan><tspan class="d">:</tspan></text>
     <text y="112"><tspan class="d">  - </tspan><tspan class="v">Instalación y mantenimiento de redes para transmisión de datos</tspan></text>
@@ -40,7 +40,7 @@
     <text y="200"><tspan class="d">  - </tspan><tspan class="s">🌐 Redes</tspan><tspan class="d">: cableado estructurado, conectores RJ45, switches</tspan></text>
     <text y="224"><tspan class="d">  - </tspan><tspan class="s">🔧 Hardware</tspan><tspan class="d">: montaje, mantenimiento y diagnóstico de equipos</tspan></text>
     <text y="248"><tspan class="d">  - </tspan><tspan class="s">🐧 Sistemas</tspan><tspan class="d">: instalación y configuración de Windows y Linux</tspan></text>
-    <text y="272"><tspan class="d">  - </tspan><tspan class="s">🎬 Contenido</tspan><tspan class="d">: guiones, edición y canal de YouTube</tspan></text>
+    <text y="272"><tspan class="d">  - </tspan><tspan class="s">🎮 Gaming</tspan><tspan class="d">: PC gaming y noticias tech</tspan></text>
 
     <text y="312"><tspan class="k">languages</tspan><tspan class="d">:</tspan></text>
     <text y="336"><tspan class="d">  - </tspan><tspan class="v">Español: nativo</tspan></text>
@@ -53,5 +53,5 @@
     <text y="488"><tspan class="k">mindset</tspan><tspan class="d">: </tspan><tspan class="s">"aprendo algo nuevo cada día"</tspan></text>
     <text y="512"><tspan class="k">goal</tspan><tspan class="d">: </tspan><tspan class="s">"hoy FP Básica, mañana algo grande"</tspan></text>
   </g>
-  <text x="30" y="625"><tspan class="p">guillermo@modokernel:~$ </tspan><tspan class="d blink">█</tspan></text>
+  <text x="30" y="625"><tspan class="p">guillermo@williamdrake:~$ </tspan><tspan class="d blink">█</tspan></text>
 </svg>
