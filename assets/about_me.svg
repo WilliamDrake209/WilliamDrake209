@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="900" height="650" viewBox="0 0 900 650">
+  <defs>
+    <filter id="glow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      text { font-family:'Courier New',Consolas,monospace; font-size:16px; }
+      .k { fill:#ff2a6d; font-weight:bold }   /* claves */
+      .v { fill:#05d9e8 }                      /* valores */
+      .s { fill:#f9f002 }                      /* strings / destacados */
+      .c { fill:#7a5c99; font-style:italic }   /* comentarios */
+      .d { fill:#e0d4ff }                      /* texto normal */
+      .p { fill:#39ff14 }                      /* prompt */
+      .blink { animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity:0 } }
+    </style>
+  </defs>
+
+  <!-- ventana -->
+  <rect x="6" y="6" width="888" height="638" rx="10" fill="#0d0221" stroke="#05d9e8" stroke-width="2" filter="url(#glow)"/>
+  <rect x="6" y="6" width="888" height="36" rx="10" fill="#1a0536"/>
+  <rect x="6" y="30" width="888" height="12" fill="#1a0536"/>
+  <line x1="6" y1="42" x2="894" y2="42" stroke="#ff2a6d" stroke-width="1.5"/>
+  <circle cx="30" cy="24" r="6" fill="#ff2a6d"/>
+  <circle cx="52" cy="24" r="6" fill="#f9f002"/>
+  <circle cx="74" cy="24" r="6" fill="#05d9e8"/>
+  <text x="450" y="29" text-anchor="middle" class="d" style="font-size:14px">guillermo@modokernel:~$ cat about_me.yaml</text>
+
+  <g transform="translate(30,75)">
+    <text y="0"><tspan class="k">name</tspan><tspan class="d">: </tspan><tspan class="s">Guillermo</tspan></text>
+    <text y="24"><tspan class="k">role</tspan><tspan class="d">: </tspan><tspan class="v">Estudiante de FP Básica · Informática y Comunicaciones</tspan></text>
+    <text y="48"><tspan class="k">creator</tspan><tspan class="d">: </tspan><tspan class="v">ModoKernel</tspan><tspan class="c">  # YouTube · noticias de informática y videojuegos</tspan></text>
+
+    <text y="88"><tspan class="k">studying</tspan><tspan class="d">:</tspan></text>
+    <text y="112"><tspan class="d">  - </tspan><tspan class="v">Instalación y mantenimiento de redes para transmisión de datos</tspan></text>
+    <text y="136"><tspan class="d">  - </tspan><tspan class="v">Operaciones auxiliares para la configuración y la explotación</tspan></text>
+
+    <text y="176"><tspan class="k">skills</tspan><tspan class="d">:</tspan></text>
+    <text y="200"><tspan class="d">  - </tspan><tspan class="s">🌐 Redes</tspan><tspan class="d">: cableado estructurado, conectores RJ45, switches</tspan></text>
+    <text y="224"><tspan class="d">  - </tspan><tspan class="s">🔧 Hardware</tspan><tspan class="d">: montaje, mantenimiento y diagnóstico de equipos</tspan></text>
+    <text y="248"><tspan class="d">  - </tspan><tspan class="s">🐧 Sistemas</tspan><tspan class="d">: instalación y configuración de Windows y Linux</tspan></text>
+    <text y="272"><tspan class="d">  - </tspan><tspan class="s">🎬 Contenido</tspan><tspan class="d">: guiones, edición y canal de YouTube</tspan></text>
+
+    <text y="312"><tspan class="k">languages</tspan><tspan class="d">:</tspan></text>
+    <text y="336"><tspan class="d">  - </tspan><tspan class="v">Español: nativo</tspan></text>
+    <text y="360"><tspan class="d">  - </tspan><tspan class="v">English: A2–B1</tspan><tspan class="c">  # subiendo de nivel 📈</tspan></text>
+
+    <text y="400"><tspan class="k">next_level</tspan><tspan class="d">:</tspan></text>
+    <text y="424"><tspan class="d">  - </tspan><tspan class="v">Erasmus+ FP 2027</tspan><tspan class="c">  # ✈ en proceso</tspan></text>
+    <text y="448"><tspan class="d">  - </tspan><tspan class="v">Seguir formándome en sistemas, redes y ciberseguridad</tspan></text>
+
+    <text y="488"><tspan class="k">mindset</tspan><tspan class="d">: </tspan><tspan class="s">"aprendo algo nuevo cada día"</tspan></text>
+    <text y="512"><tspan class="k">goal</tspan><tspan class="d">: </tspan><tspan class="s">"hoy FP Básica, mañana algo grande"</tspan></text>
+  </g>
+  <text x="30" y="625"><tspan class="p">guillermo@modokernel:~$ </tspan><tspan class="d blink">█</tspan></text>
+</svg>
