@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Guillermo — IT & Comms // ModoKernel" width="100%"/>
+  <img src="./assets/banner.svg" alt="Guillermo — IT & Comms" width="100%"/>
 </p>
 
 <p align="center">
   <a href="https://github.com/WilliamDrake209">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=FF2A6D&center=true&vCenter=true&width=650&lines=%3E+Redes+%2F%2F+Hardware+%2F%2F+Sistemas;%3E+Creador+de+ModoKernel+en+YouTube;%3E+Aprendiendo+algo+nuevo+cada+d%C3%ADa;%3E+Hoy+FP+B%C3%A1sica.+Ma%C3%B1ana%2C+algo+grande." alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=FF2A6D&center=true&vCenter=true&width=650&lines=%3E+Redes+%2F%2F+Hardware+%2F%2F+Sistemas;%3E+Aprendiendo+algo+nuevo+cada+d%C3%ADa;%3E+Hoy+FP+B%C3%A1sica.+Ma%C3%B1ana%2C+algo+grande." alt="Typing SVG"/>
   </a>
 </p>
 
@@ -26,7 +26,7 @@
 
 Desde pequeño me ha flipado entender **cómo funcionan las cosas por dentro**: abrir un PC, ver qué hace cada pieza y por qué no arranca. Ahora estoy en **FP Básica de Informática y Comunicaciones**, donde trasteo con **cableado de red, montaje de equipos y configuración de sistemas**… pero la verdad es que me paso el día aprendiendo más de lo que piden en clase.
 
-También llevo **[ModoKernel](https://www.youtube.com/@ModoKernel)**, mi canal de YouTube donde cuento **las noticias de la informática y los videojuegos** de todo el mundo, para gente que, como yo, quiere enterarse de lo que está pasando.
+Y cuando no estoy trasteando con cables o sistemas, me encontrarás jugando en Steam 🎮.
 
 ¿Mi objetivo? Seguir subiendo de nivel. **Hoy FP Básica, mañana algo grande.** 🚀
 
@@ -71,10 +71,9 @@ También llevo **[ModoKernel](https://www.youtube.com/@ModoKernel)**, mi canal d
 <tr>
 <td align="center" colspan="2">
 
-### 🎬 Creador de contenido
-<a href="https://www.youtube.com/@ModoKernel"><img src="https://img.shields.io/badge/YouTube-ModoKernel-ff2a6d?style=for-the-badge&logo=youtube&logoColor=f9f002&labelColor=0d0221"/></a>
+### 🎮 Gaming
+<a href="https://steamcommunity.com/profiles/76561199200788059/"><img src="https://img.shields.io/badge/Steam-Mi_perfil-ff2a6d?style=for-the-badge&logo=steam&logoColor=f9f002&labelColor=0d0221"/></a>
 <img src="https://img.shields.io/badge/Noticias_tech-0d0221?style=for-the-badge&logo=rss&logoColor=05d9e8"/>
-<img src="https://img.shields.io/badge/Videojuegos-0d0221?style=for-the-badge&logo=steam&logoColor=f9f002"/>
 
 </td>
 </tr>
@@ -96,7 +95,7 @@ También llevo **[ModoKernel](https://www.youtube.com/@ModoKernel)**, mi canal d
 ## `> ping guillermo`
 
 <p align="center">
-  <a href="https://www.youtube.com/@ModoKernel"><img src="https://img.shields.io/badge/YouTube-0d0221?style=for-the-badge&logo=youtube&logoColor=ff2a6d"/></a>
+  <a href="https://steamcommunity.com/profiles/76561199200788059/"><img src="https://img.shields.io/badge/Steam-0d0221?style=for-the-badge&logo=steam&logoColor=ff2a6d"/></a>
   <a href="https://github.com/WilliamDrake209"><img src="https://img.shields.io/badge/GitHub-0d0221?style=for-the-badge&logo=github&logoColor=05d9e8"/></a>
 </p>
 
